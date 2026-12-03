@@ -1,6 +1,72 @@
 {
- "updatedAt": "2026-12-02T11:52:56+09:00",
+ "updatedAt": "2026-12-03T11:32:37+09:00",
  "items": [
+  {
+   "source": "artnuri",
+   "sourceName": "아트누리",
+   "title": "제4회 BPAM아카데미:커넥트 참가 신청 안내",
+   "url": "https://artnuri.or.kr/crawler/info/search.do?docid=&source=&pageSetting=1&sc_seNo=&key=2301170002&sc_orderBy=&recordCountPerPage=10&pageIndex=1&sc_hash=&sc_list=&seNo=&sw=&sc_genre=&sc_genre=%EB%AE%A4%EC%A7%80%EC%BB%AC&sc_target=&sc_local=&sc_field=&sc_isDo=",
+   "period": "2026-12-04",
+   "deadline": "2026-12-04",
+   "meta": "진행중 전체 #(재)부산문화재단 #전체",
+   "tags": [
+    "뮤지컬"
+   ],
+   "id": "25375196a96d5868",
+   "firstSeen": "2026-12-03T11:32:37+09:00",
+   "baseline": false,
+   "lastSeen": "2026-12-03T11:32:37+09:00"
+  },
+  {
+   "source": "culture",
+   "sourceName": "문화포털",
+   "title": "2027 국립아시아문화전당재단 파트너십 공연 유통 작품 공모",
+   "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=2&rcrtSn=257286&menuNo=200104&sSort=1&pageIndex=1",
+   "period": "2026-12-17",
+   "deadline": "2026-12-17",
+   "meta": "(재)예술경영지원센터 기업·단체 창작지원 사업지원 진행중",
+   "tags": [
+    "뮤지컬",
+    "창작·공연"
+   ],
+   "id": "bbd2f6261d9f8f28",
+   "firstSeen": "2026-12-03T11:32:37+09:00",
+   "baseline": false,
+   "lastSeen": "2026-12-03T11:32:37+09:00"
+  },
+  {
+   "source": "culture",
+   "sourceName": "문화포털",
+   "title": "2027년 지역 대표예술단체 지원사업 예술단체(신규) 선정 공모",
+   "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=2&rcrtSn=257275&menuNo=200104&sSort=1&pageIndex=1",
+   "period": "2026-12-09",
+   "deadline": "2026-12-09",
+   "meta": "공주문화관광재단 예술인,기업·단체 창작지원 사업지원 진행중",
+   "tags": [
+    "뮤지컬",
+    "창작·공연"
+   ],
+   "id": "eddc55818cb988e7",
+   "firstSeen": "2026-12-03T11:32:37+09:00",
+   "baseline": false,
+   "lastSeen": "2026-12-03T11:32:37+09:00"
+  },
+  {
+   "source": "culture",
+   "sourceName": "문화포털",
+   "title": "[대관] 27'1월 시설 대관 일정",
+   "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=2&rcrtSn=257565&menuNo=200104&sSort=1&pageIndex=1",
+   "period": "2026-12-10",
+   "deadline": "2026-12-10",
+   "meta": "국립춘천박물관 일반인,예술인,관련종사자,기업·단체 공간 시설 진행중",
+   "tags": [
+    "뮤지컬"
+   ],
+   "id": "8981450941c9163e",
+   "firstSeen": "2026-12-03T11:32:37+09:00",
+   "baseline": false,
+   "lastSeen": "2026-12-03T11:32:37+09:00"
+  },
   {
    "source": "artnuri",
    "sourceName": "아트누리",
@@ -16,7 +82,7 @@
    "id": "2db04d10814f88a1",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -33,7 +99,7 @@
    "id": "663aa7e78d0a41cc",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -49,7 +115,7 @@
    "id": "c26615409b4e414f",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -66,7 +132,7 @@
    "id": "d6075152146275e1",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -83,7 +149,7 @@
    "id": "4c6f8a5e987d2cf3",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -100,7 +166,7 @@
    "id": "f4614e12df3c2efe",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -116,7 +182,7 @@
    "id": "ebed0c78a4db668e",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -132,7 +198,7 @@
    "id": "89d2375e8eedb4c2",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -148,7 +214,7 @@
    "id": "25147e5f0da67bff",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -164,7 +230,7 @@
    "id": "788c00910e85e4d6",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -180,7 +246,7 @@
    "id": "e88e7bea0c448fb2",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -197,7 +263,7 @@
    "id": "7ba5f51ffffc8318",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -213,7 +279,7 @@
    "id": "aca5b625dccabe28",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -230,7 +296,7 @@
    "id": "5df4b9d4a4743373",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -247,7 +313,7 @@
    "id": "9e3c039ef786b8b6",
    "firstSeen": "2026-12-02T11:52:56+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -264,7 +330,7 @@
    "id": "a3442367aeca9166",
    "firstSeen": "2026-12-01T14:51:44+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -281,7 +347,7 @@
    "id": "e110026268c3153e",
    "firstSeen": "2026-12-01T14:51:44+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -297,7 +363,7 @@
    "id": "61b7444585befee8",
    "firstSeen": "2026-12-01T14:51:44+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -314,7 +380,7 @@
    "id": "1c171a2de7516fb4",
    "firstSeen": "2026-12-01T14:51:44+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -330,7 +396,7 @@
    "id": "63bd701f65fadc35",
    "firstSeen": "2026-11-30T22:53:36+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -346,7 +412,7 @@
    "id": "8c0590362c460f29",
    "firstSeen": "2026-11-30T22:53:36+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -363,7 +429,7 @@
    "id": "8361fd565566f6c9",
    "firstSeen": "2026-11-27T21:38:20+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -380,7 +446,7 @@
    "id": "5da12c8d6f1eef32",
    "firstSeen": "2026-11-27T21:38:20+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -397,7 +463,7 @@
    "id": "930bfec2c23c6e2a",
    "firstSeen": "2026-11-27T10:46:39+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -413,7 +479,7 @@
    "id": "25050eb5bccbe4d3",
    "firstSeen": "2026-11-27T10:46:39+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -430,7 +496,7 @@
    "id": "0aa1d179fabc3e01",
    "firstSeen": "2026-11-27T10:46:39+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -447,23 +513,7 @@
    "id": "497f9943f976c938",
    "firstSeen": "2026-11-27T10:46:39+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
-  },
-  {
-   "source": "culture",
-   "sourceName": "문화포털",
-   "title": "2026 예술인 검진비 지원 연장 공고",
-   "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=2&rcrtSn=257158&menuNo=200104&sSort=1&pageIndex=1",
-   "period": "2026-12-02",
-   "deadline": "2026-12-02",
-   "meta": "대전문화재단 예술인 복지 진행중",
-   "tags": [
-    "뮤지컬"
-   ],
-   "id": "85dee025be1056ac",
-   "firstSeen": "2026-11-27T10:46:39+09:00",
-   "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -479,7 +529,7 @@
    "id": "f10120a475d77a10",
    "firstSeen": "2026-11-27T10:46:39+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -496,7 +546,7 @@
    "id": "eead6282a3b7c798",
    "firstSeen": "2026-11-27T10:46:39+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -511,6 +561,22 @@
     "창작·공연"
    ],
    "id": "ccffd11d2d6839ec",
+   "firstSeen": "2026-11-27T10:46:39+09:00",
+   "baseline": false,
+   "lastSeen": "2026-12-03T11:32:37+09:00"
+  },
+  {
+   "source": "culture",
+   "sourceName": "문화포털",
+   "title": "2026 예술인 검진비 지원 연장 공고",
+   "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=2&rcrtSn=257158&menuNo=200104&sSort=1&pageIndex=1",
+   "period": "2026-12-02",
+   "deadline": "2026-12-02",
+   "meta": "대전문화재단 예술인 복지 진행중",
+   "tags": [
+    "뮤지컬"
+   ],
+   "id": "85dee025be1056ac",
    "firstSeen": "2026-11-27T10:46:39+09:00",
    "baseline": false,
    "lastSeen": "2026-12-02T11:52:56+09:00"
@@ -546,7 +612,7 @@
    "id": "daaeeef6e0a9929e",
    "firstSeen": "2026-11-25T08:55:53+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -562,7 +628,7 @@
    "id": "360ce4a2f60eb6a2",
    "firstSeen": "2026-11-25T08:55:53+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -576,7 +642,7 @@
    "id": "56848d08214531f3",
    "firstSeen": "2026-11-25T08:55:53+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -590,24 +656,7 @@
    "id": "356f1447146d5f29",
    "firstSeen": "2026-11-25T08:55:53+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
-  },
-  {
-   "source": "artnuri",
-   "sourceName": "아트누리",
-   "title": "2027년 공연장상주단체 육성지원사업 공모 공고 공지",
-   "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=IFAC_MENU_20261124011610001",
-   "period": "2026-12-02",
-   "deadline": "2026-12-02",
-   "meta": "진행중 단체 #인천문화재단 #연극 #뮤지컬 #무용 #음악 #전통예술 #다원예술",
-   "tags": [
-    "뮤지컬",
-    "창작·공연"
-   ],
-   "id": "064b8a0eee46f5f5",
-   "firstSeen": "2026-11-24T22:52:24+09:00",
-   "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -622,6 +671,23 @@
     "창작·공연"
    ],
    "id": "0d071eb2e35bc9ec",
+   "firstSeen": "2026-11-24T22:52:24+09:00",
+   "baseline": false,
+   "lastSeen": "2026-12-03T11:32:37+09:00"
+  },
+  {
+   "source": "artnuri",
+   "sourceName": "아트누리",
+   "title": "2027년 공연장상주단체 육성지원사업 공모 공고 공지",
+   "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=IFAC_MENU_20261124011610001",
+   "period": "2026-12-02",
+   "deadline": "2026-12-02",
+   "meta": "진행중 단체 #인천문화재단 #연극 #뮤지컬 #무용 #음악 #전통예술 #다원예술",
+   "tags": [
+    "뮤지컬",
+    "창작·공연"
+   ],
+   "id": "064b8a0eee46f5f5",
    "firstSeen": "2026-11-24T22:52:24+09:00",
    "baseline": false,
    "lastSeen": "2026-12-02T11:52:56+09:00"
@@ -656,7 +722,7 @@
    "id": "e742369d64fbcd9f",
    "firstSeen": "2026-11-23T22:01:43+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -673,7 +739,7 @@
    "id": "b703685f79b06e00",
    "firstSeen": "2026-11-23T22:01:43+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -690,7 +756,7 @@
    "id": "94beb6301a77847c",
    "firstSeen": "2026-11-23T04:47:15+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -706,7 +772,7 @@
    "id": "a0faefbdfaf6e586",
    "firstSeen": "2026-11-23T04:47:15+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -739,7 +805,7 @@
    "id": "0126ee63ece5fae3",
    "firstSeen": "2026-11-21T05:28:25+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -756,24 +822,7 @@
    "id": "7a99a928ff5ef0b3",
    "firstSeen": "2026-11-21T05:28:25+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
-  },
-  {
-   "source": "artnuri",
-   "sourceName": "아트누리",
-   "title": "2027년 제1차 포천반월아트홀 공연장 대관 공고",
-   "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=PCFAC_NOTICE_20261120073004001",
-   "period": "2026-12-02",
-   "deadline": "2026-12-02",
-   "meta": "진행중 전체 #포천문화관광재단 #연극 #뮤지컬 #무용 #음악 #전통예술 #다원예술",
-   "tags": [
-    "뮤지컬",
-    "창작·공연"
-   ],
-   "id": "a93f8e982c32ac5d",
-   "firstSeen": "2026-11-20T20:50:27+09:00",
-   "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -790,7 +839,7 @@
    "id": "8cbc1912e322a1b9",
    "firstSeen": "2026-11-20T20:50:27+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -805,6 +854,23 @@
     "창작·공연"
    ],
    "id": "a4d81e585ce9e827",
+   "firstSeen": "2026-11-20T20:50:27+09:00",
+   "baseline": false,
+   "lastSeen": "2026-12-03T11:32:37+09:00"
+  },
+  {
+   "source": "artnuri",
+   "sourceName": "아트누리",
+   "title": "2027년 제1차 포천반월아트홀 공연장 대관 공고",
+   "url": "https://artnuri.or.kr/crawler/info/view.do?seNo=001&key=2301170002&docid=PCFAC_NOTICE_20261120073004001",
+   "period": "2026-12-02",
+   "deadline": "2026-12-02",
+   "meta": "진행중 전체 #포천문화관광재단 #연극 #뮤지컬 #무용 #음악 #전통예술 #다원예술",
+   "tags": [
+    "뮤지컬",
+    "창작·공연"
+   ],
+   "id": "a93f8e982c32ac5d",
    "firstSeen": "2026-11-20T20:50:27+09:00",
    "baseline": false,
    "lastSeen": "2026-12-02T11:52:56+09:00"
@@ -840,7 +906,7 @@
    "id": "8f7783854f53ae6b",
    "firstSeen": "2026-11-19T20:49:24+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -873,7 +939,7 @@
    "id": "cc91b563bae01404",
    "firstSeen": "2026-11-19T05:38:47+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -906,7 +972,7 @@
    "id": "55e9360e3fab6b1e",
    "firstSeen": "2026-11-18T01:09:49+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1038,7 +1104,7 @@
    "id": "df1fe64fd967d8e9",
    "firstSeen": "2026-11-17T04:40:17+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1071,7 +1137,7 @@
    "id": "a5890f3e9baf6f1f",
    "firstSeen": "2026-11-16T15:42:28+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -1138,7 +1204,7 @@
    "id": "3a71aaea378a0e34",
    "firstSeen": "2026-11-13T20:09:13+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -1236,7 +1302,7 @@
    "id": "cfb67ff4427aac07",
    "firstSeen": "2026-11-10T16:26:33+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -1250,7 +1316,7 @@
    "id": "75aba5f356584cea",
    "firstSeen": "2026-11-10T16:26:33+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -1264,7 +1330,7 @@
    "id": "80901d6d05b2d117",
    "firstSeen": "2026-11-10T16:26:33+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -1278,7 +1344,7 @@
    "id": "ac1d93e71cdd56ff",
    "firstSeen": "2026-11-10T16:26:33+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1359,7 +1425,7 @@
    "id": "3d801998182e9556",
    "firstSeen": "2026-11-09T20:43:40+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -1523,7 +1589,7 @@
    "id": "b5da45e57d26350c",
    "firstSeen": "2026-11-06T05:02:21+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1539,7 +1605,7 @@
    "id": "1f79f7cea8c6ae71",
    "firstSeen": "2026-11-06T05:02:21+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1556,7 +1622,7 @@
    "id": "b3fe8887ede948a7",
    "firstSeen": "2026-11-06T05:02:21+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1572,7 +1638,7 @@
    "id": "bc6217a507580f70",
    "firstSeen": "2026-11-06T05:02:21+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1588,7 +1654,7 @@
    "id": "fac429c863b0fab0",
    "firstSeen": "2026-11-06T05:02:21+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1604,7 +1670,7 @@
    "id": "aa4da82b62fb8c6a",
    "firstSeen": "2026-11-06T05:02:21+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-01T14:51:44+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1687,7 +1753,7 @@
    "id": "16b6f225a375a189",
    "firstSeen": "2026-11-05T04:50:39+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -1703,7 +1769,7 @@
    "id": "9f1e94436de7fe52",
    "firstSeen": "2026-11-05T04:50:39+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -1720,7 +1786,7 @@
    "id": "f52b9158363416e8",
    "firstSeen": "2026-11-04T20:04:16+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1752,7 +1818,7 @@
    "id": "357ba95b4a15f33f",
    "firstSeen": "2026-11-04T10:27:06+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -1982,7 +2048,7 @@
    "id": "ddbfea5f80876fb3",
    "firstSeen": "2026-11-01T04:21:23+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -1998,7 +2064,7 @@
    "id": "4b124e1cd9d994c8",
    "firstSeen": "2026-11-01T04:21:23+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -2079,7 +2145,7 @@
    "id": "2ae41b64f4e51b9f",
    "firstSeen": "2026-10-29T05:20:18+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -2095,7 +2161,7 @@
    "id": "2e9f9a18615c2a3e",
    "firstSeen": "2026-10-28T22:06:09+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -2228,7 +2294,7 @@
    "id": "d5b8b117ca4fa027",
    "firstSeen": "2026-10-28T07:20:54+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -2244,7 +2310,7 @@
    "id": "2bec8b12f82bd6fb",
    "firstSeen": "2026-10-28T07:20:54+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -2260,7 +2326,7 @@
    "id": "8feaccb39c6fff89",
    "firstSeen": "2026-10-28T07:20:54+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -2277,7 +2343,7 @@
    "id": "1c4a90b2e0917a65",
    "firstSeen": "2026-10-28T07:20:54+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -2294,7 +2360,7 @@
    "id": "179e67e70b8971a8",
    "firstSeen": "2026-10-28T07:20:54+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -2311,7 +2377,7 @@
    "id": "625bad054662db31",
    "firstSeen": "2026-10-28T00:24:37+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -2327,7 +2393,7 @@
    "id": "7b10007cb7d55a62",
    "firstSeen": "2026-10-27T18:06:44+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -2344,7 +2410,7 @@
    "id": "c9dc0dc11f996377",
    "firstSeen": "2026-10-27T18:06:44+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -2361,7 +2427,7 @@
    "id": "d772ca442e7e6358",
    "firstSeen": "2026-10-27T18:06:44+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -2426,7 +2492,7 @@
    "id": "304685ba7132c11f",
    "firstSeen": "2026-10-27T05:33:49+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -2789,7 +2855,7 @@
    "id": "2a3b999a72fab5f6",
    "firstSeen": "2026-10-17T01:44:26+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -2806,7 +2872,7 @@
    "id": "aa5a1bb858ce43a8",
    "firstSeen": "2026-10-17T01:44:26+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -2937,7 +3003,7 @@
    "id": "19c47a3c1f10031b",
    "firstSeen": "2026-10-15T04:27:36+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -3053,7 +3119,7 @@
    "id": "ea52c03041bb4354",
    "firstSeen": "2026-10-13T19:43:59+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -3202,7 +3268,7 @@
    "id": "942affb35268ab22",
    "firstSeen": "2026-10-12T15:06:38+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -3216,7 +3282,7 @@
    "id": "f5fe0a8f733182bb",
    "firstSeen": "2026-10-12T15:06:38+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -3230,7 +3296,7 @@
    "id": "f9c614102f02f8df",
    "firstSeen": "2026-10-12T15:06:38+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -3244,7 +3310,7 @@
    "id": "4fd23f7fd757e6b2",
    "firstSeen": "2026-10-12T15:06:38+09:00",
    "baseline": false,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -3578,7 +3644,7 @@
    "id": "6cca254735fa6318",
    "firstSeen": "2026-10-12T01:51:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -3594,7 +3660,7 @@
    "id": "9e21997f85c5e74b",
    "firstSeen": "2026-10-12T01:51:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "artnuri",
@@ -4073,7 +4139,7 @@
    "id": "e14dc39a5c00ade5",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4089,7 +4155,7 @@
    "id": "345274283e80d357",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4105,7 +4171,7 @@
    "id": "1a717640ae2e1315",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4121,7 +4187,7 @@
    "id": "c8dc7f72abf225f2",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4137,13 +4203,13 @@
    "id": "56a69da22d8fea25",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
    "sourceName": "문화포털",
    "title": "2026년 아르코공연연습센터@울산 3차 수시대관 공고",
-   "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=2&rcrtSn=223831&menuNo=200104&sSort=1&pageIndex=1",
+   "url": "https://www.culture.go.kr/portal/cltBnf/cltSup/view.do?viewTp=2&rcrtSn=223831&menuNo=200104&sSort=1&pageIndex=2",
    "period": "2026-12-24",
    "deadline": "2026-12-24",
    "meta": "울산문화관광재단 예술인,기업·단체 공간 시설 진행중",
@@ -4154,7 +4220,7 @@
    "id": "97d63691e91d197f",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4170,7 +4236,7 @@
    "id": "53ff7208cb34e74a",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4186,7 +4252,7 @@
    "id": "b678d175cb4739eb",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4203,7 +4269,7 @@
    "id": "e08daeab5e562492",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4219,7 +4285,7 @@
    "id": "b7512020af1e7a9b",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4235,7 +4301,7 @@
    "id": "945adad6371625be",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4251,7 +4317,7 @@
    "id": "529d19696019fa3d",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4268,7 +4334,7 @@
    "id": "33a46aea66dede43",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4284,7 +4350,7 @@
    "id": "f64d7795572726d6",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4300,7 +4366,7 @@
    "id": "e88dc7d3f542e98a",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4316,7 +4382,7 @@
    "id": "0adab33986f0bb1b",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4332,7 +4398,7 @@
    "id": "0a44268bd380988f",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4349,7 +4415,7 @@
    "id": "e441fd9c80deedc6",
    "firstSeen": "2026-10-12T01:47:20+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "culture",
@@ -4983,7 +5049,7 @@
    "id": "34573cd2d2fc7e48",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -4999,7 +5065,7 @@
    "id": "e98b6eac6a9a7f52",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5013,7 +5079,7 @@
    "id": "31cd9071772b201a",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5029,7 +5095,7 @@
    "id": "662ea4785cc671d2",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5045,7 +5111,7 @@
    "id": "e45e0232923f0784",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5059,7 +5125,7 @@
    "id": "e3995d1686e777d1",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5073,7 +5139,7 @@
    "id": "b056a6851555a71e",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5087,7 +5153,7 @@
    "id": "b13461a149abe61b",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5101,7 +5167,7 @@
    "id": "1f16b658e7810f2d",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5117,7 +5183,7 @@
    "id": "2a26eeb90b120dba",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -5134,7 +5200,7 @@
    "id": "fdb69083b649ee01",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -5151,7 +5217,7 @@
    "id": "989f6dd7ec986194",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -5168,7 +5234,7 @@
    "id": "76dac840f1b9be05",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
@@ -5184,7 +5250,7 @@
    "id": "cd2a92bc28890b56",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "storyum",
@@ -5198,7 +5264,7 @@
    "id": "d1af4db1397f72d4",
    "firstSeen": "2026-10-12T01:30:51+09:00",
    "baseline": true,
-   "lastSeen": "2026-12-02T11:52:56+09:00"
+   "lastSeen": "2026-12-03T11:32:37+09:00"
   },
   {
    "source": "arko",
