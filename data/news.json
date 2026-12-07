@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T02:58:04+09:00",
+ "updatedAt": "2026-12-07T09:20:48+09:00",
  "items": [
   {
    "title": "광주문화재단, 예술인 목소리 담은 통합 문화예술정책 마련 나서",
@@ -24,15 +24,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lZy1sbmNWbzYwX3h6TTZCeC1lYjNaSWlBQW5KaGIyanZWTUJJMm9UQlMzR1oxc1lYNGVKaHlJaE1vOGVsNWdFc0xXYnIzQjZQSkdhTHczTXFFSkpKSEhUZ2pB?oc=5",
    "press": "이코노미스트",
    "published": "2026-12-04T16:19:00+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "포럼·행사"
-  },
-  {
-   "title": "서울연극협회, 제1회 STA 서울연극대상 개최…연극인·시민 함께하는 시상식 마련",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMFZkSnlTZEdSRnVHNFpWb3VfM1RjRlNMTlk2UHk1SnZReENvMTlJdG54MEV0YjZyWWdGendkcnVrWnc0cXNHNlBLX2lIc014c1l4dWlKQ0Eyel9sYmppcGM1YVNYSkRVTkE?oc=5",
-   "press": "서울파이낸스",
-   "published": "2026-12-04T16:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "포럼·행사"
@@ -72,6 +63,15 @@
    "summary": "",
    "via": "Google 뉴스",
    "category": "포럼·행사"
+  },
+  {
+   "title": "‘2026 대형 뮤지컬 낭독공연 지원사업’ 선정작…창작뮤지컬 '마이 블러디 보드카', 12월 낭독공연",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGRWV3RlZacEQ4c25LYlpiM0kwMkQtT2lTNUZQQXFmemZ0Y2JCVFUwYlI2MXQxT3g0WFNxTTVLck82QWN4MXFidU9UZGhydnEzUFZFYkl2Qm9KT0twMFN6dW1fR2RTN01P?oc=5",
+   "press": "서울자치신문",
+   "published": "2026-12-04T09:42:50+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "정책·지원"
   },
   {
    "title": "문화체육관광부, 2027년도 예산 9조 6,307억 원 확정",
@@ -569,18 +569,18 @@
    "category": "정책·지원"
   },
   {
-   "title": "문체부, ‘대중문화예술 제작스태프 대상’…김상미 PD·송종희 분장감독 등 장관 표창",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtSVltVnFhaXlsVmxGcVpLZFN1T1Z1T0dIUFVzTm5VMUdrRy12eGJYaHVJRk1zT1AyNDRHa0FFWEo5cUtDOFhSMlpXWU16YXhMZHJOR2dMSS1zT3A5d1NWdlV0aw?oc=5",
-   "press": "MHN스포츠",
+   "title": "\"국립미술관 후보지 검토\"…신영재 홍천군수, 문체부 1차관 면담",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZVBjMUFUU0ZBbWtWa0EtamxZODR1c093WmltdTF4c3lKMElnRW9CazJ4ZGNqMzlOTkdjY2lDM18xM3N3Y1FRdHU3Ti1kODM1NnpPWFVrbXJ1c29JOHBwU0l5cFdkcTRGZ09r?oc=5",
+   "press": "프레시안",
    "published": "2026-11-13T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "정책·지원"
   },
   {
-   "title": "\"국립미술관 후보지 검토\"…신영재 홍천군수, 문체부 1차관 면담",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZVBjMUFUU0ZBbWtWa0EtamxZODR1c093WmltdTF4c3lKMElnRW9CazJ4ZGNqMzlOTkdjY2lDM18xM3N3Y1FRdHU3Ti1kODM1NnpPWFVrbXJ1c29JOHBwU0l5cFdkcTRGZ09r?oc=5",
-   "press": "프레시안",
+   "title": "문체부, ‘대중문화예술 제작스태프 대상’…김상미 PD·송종희 분장감독 등 장관 표창",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtSVltVnFhaXlsVmxGcVpLZFN1T1Z1T0dIUFVzTm5VMUdrRy12eGJYaHVJRk1zT1AyNDRHa0FFWEo5cUtDOFhSMlpXWU16YXhMZHJOR2dMSS1zT3A5d1NWdlV0aw?oc=5",
+   "press": "MHN스포츠",
    "published": "2026-11-13T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -617,15 +617,6 @@
    "title": "예술경영지원센터, 런던·홍콩서 ‘K-뮤지컬 로드쇼’…창작뮤지컬 8편 소개",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82Z2xmVXpDQWljZlVlNGZkTThhejU1UDdGQ29qWXhvU3p4MzhjZzMtRnQ1d0JYVkJWWTdlTHdPSDNkTUVubmJhRGZNWlpCZmp6cEh6X1A5S3LSAVRBVV95cUxON0dtYmFXU3JkTFdqTTRFRGI5MThwUU1mTEhMWmJGdlA1VExDaFlLS3RoS04wTlg0cTFWVFpIQU5mRjRPNGt0T0p6bkdFZkc3dS1hS0I?oc=5",
    "press": "세계일보",
-   "published": "2026-11-12T17:00:00+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "정책·지원"
-  },
-  {
-   "title": "[성기숙의 문화읽기]예술위 합의제 20년, 이제는 법을 바꿀 때다",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lWGp0dUJFS2JaSGVPVnFCUTliWWRRcVAwMGlQMTBrUUlHUTBNVlZnR1JqRUpQYjZvS25iUzd3d3FFaWJfS2h6dTBEM3hQeGpqNVJWS0xPck9aVTN4SnJ5bE11OWJqRU5DVnlZ?oc=5",
-   "press": "서울문화투데이",
    "published": "2026-11-12T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -830,6 +821,15 @@
    "category": "포럼·행사"
   },
   {
+   "title": "\"10~20년 지나도 회당 몇 만원\"…뮤지컬배우협회 만든 이유",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wdHAxMmdhNFgzbXE3WF94dFpDR1dIVXU2bVNtSnBNWWFDaXBsRk9vZDZSc0o1M21feFpRcTFac3lqYXB3RWFYcTl2NkxtbGFuNWxOaEFqV1ZJVFhDdDljZdIBeEFVX3lxTE5FZ3FieFVoaHBmN2VxYWFTN09MSXYzREFLRDBFNzVXemtGVFV0TmI2YmpZdGVWeVRnVnNNS01lNE95cUdkeHZrUDVDTnhsdWhfQ0tFdVp3dmw2bFVuUUN0Y09KQVJkNmtQVXJKZnlJdV91Z2JEdjJwXw?oc=5",
+   "press": "뉴시스",
+   "published": "2026-11-05T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "협회·단체"
+  },
+  {
    "title": "\"태안에 원더걸스 뜬다\" 태안군, K-POP 뮤지컬 '문나이트' 공연 개최",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pSkhCZnFPLXo5YXNnLXliZEFmQTJvekZ6YXFpb1czVjVrYUgxSC03ODV2UFd3ZTMtblczaE1KaDZsRzZid1dyaDNSMjlDTjhMeUNrUTJxRmJFLTBiMzZoSlVBbjlXNGhKNzJrbVUybkM?oc=5",
    "press": "신아일보",
@@ -911,18 +911,18 @@
    "category": "정책·지원"
   },
   {
-   "title": "문체부 '꿈의 예술단', 정부혁신 최고 사례 선정…'꿈의 예술단 2.0' 추진",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZbDhGYnlDLVlUUFVGSXBDbVBYYUNtdUxoSzFwUjFuVGx4SVgyeHk4SE5tMnNGSXlWaHN2X0pZelowck9mUWtiN0NSRVEtNWFtMEFUSzJEVlUtcUVRanozbnVURGYxSm9JWkZJNtIBcEFVX3lxTE9uckNuQ3VXdVQwaXJ2QUk1ZXRoMGJPdHUzdVZpd0F5Q25ST2cxQzVTa0N2YU9CYjByN0FVWFJ0eDdTWkhza2hYRjF1Nmx3ZzJyRE8xd2VHWGVfNWtBNE9SYkd6R09xbUZBaEFrWUFWVjE?oc=5",
-   "press": "데일리굿뉴스",
+   "title": "문체부, 정부혁신 국내 최고 사례 선정 발판 삼아 '꿈의 예술단 2.0'으로 아동·청소년의 예술적 성장을 한 단계 더 높인다",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jUlZqM1lpWk0xZm9oMl82a3BVN2FYRlNYTnRkb0pNbUprVXZBckRQMUF1V29pQ0tXOW9veVgyNFlJOGFTRjF2aDFnMWxPZ2RZaEE4cEFKR0VxZk56V1pjNTln?oc=5",
+   "press": "K-Classic News",
    "published": "2026-11-02T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "정책·지원"
   },
   {
-   "title": "문체부, 정부혁신 국내 최고 사례 선정 발판 삼아 '꿈의 예술단 2.0'으로 아동·청소년의 예술적 성장을 한 단계 더 높인다",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jUlZqM1lpWk0xZm9oMl82a3BVN2FYRlNYTnRkb0pNbUprVXZBckRQMUF1V29pQ0tXOW9veVgyNFlJOGFTRjF2aDFnMWxPZ2RZaEE4cEFKR0VxZk56V1pjNTln?oc=5",
-   "press": "K-Classic News",
+   "title": "문체부 '꿈의 예술단', 정부혁신 최고 사례 선정…'꿈의 예술단 2.0' 추진",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZbDhGYnlDLVlUUFVGSXBDbVBYYUNtdUxoSzFwUjFuVGx4SVgyeHk4SE5tMnNGSXlWaHN2X0pZelowck9mUWtiN0NSRVEtNWFtMEFUSzJEVlUtcUVRanozbnVURGYxSm9JWkZJNtIBcEFVX3lxTE9uckNuQ3VXdVQwaXJ2QUk1ZXRoMGJPdHUzdVZpd0F5Q25ST2cxQzVTa0N2YU9CYjByN0FVWFJ0eDdTWkhza2hYRjF1Nmx3ZzJyRE8xd2VHWGVfNWtBNE9SYkd6R09xbUZBaEFrWUFWVjE?oc=5",
+   "press": "데일리굿뉴스",
    "published": "2026-11-02T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -1100,18 +1100,18 @@
    "category": "정책·지원"
   },
   {
-   "title": "예술경영지원센터, 창작 뮤지컬 대형화 지원…낭독·시범공연 추진",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DUEp2YmpVUEFqRWdhQ19ibHpzanhuRE1JUHQxZ0xxNWFTUjRFb3J0Si16UlpmUFF6UW91bHN5aUZ2dXE2Vnlsbl83dWxvUHNtS25mOFJTSDhlcTdv?oc=5",
-   "press": "livesnews.com",
+   "title": "'2026 대형 뮤지컬 낭독공연 지원사업' 선정작, 뮤지컬 '1598 연안에서', 오는 28일 티켓오픈!",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QbGhiZ3hMdnA5aTZfdWl6ZDN3NFdrY0NYSktaUU1SbFl2azVCeTZMYnJVY0MyNmFFZlVISnRiRkpmbjVsR2lXeVBvOFROeHZ1OE9iazFYRTRLQUVUZVZYT09rMmN5d3RE?oc=5",
+   "press": "서울자치신문",
    "published": "2026-10-27T16:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "정책·지원"
   },
   {
-   "title": "'2026 대형 뮤지컬 낭독공연 지원사업' 선정작, 뮤지컬 '1598 연안에서', 오는 28일 티켓오픈!",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QbGhiZ3hMdnA5aTZfdWl6ZDN3NFdrY0NYSktaUU1SbFl2azVCeTZMYnJVY0MyNmFFZlVISnRiRkpmbjVsR2lXeVBvOFROeHZ1OE9iazFYRTRLQUVUZVZYT09rMmN5d3RE?oc=5",
-   "press": "서울자치신문",
+   "title": "예술경영지원센터, 창작 뮤지컬 대형화 지원…낭독·시범공연 추진",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DUEp2YmpVUEFqRWdhQ19ibHpzanhuRE1JUHQxZ0xxNWFTUjRFb3J0Si16UlpmUFF6UW91bHN5aUZ2dXE2Vnlsbl83dWxvUHNtS25mOFJTSDhlcTdv?oc=5",
+   "press": "livesnews.com",
    "published": "2026-10-27T16:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -1163,9 +1163,18 @@
    "category": "정책·지원"
   },
   {
-   "title": "국악방송·전통공연예술진흥재단 통합 확정",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqaVFxZmtldlBnWHNkalN4YVVWR2ZSQUl0a21SYVFtWFoxejRQR0pUUjZ4dWZ2WmVjcFpLMUNmZVlSX3RaN1hHUHozbEw0UnVKNXfSAVNBVV95cUxORUJCTjZJTzdXQ3gtTTV3RWpiR3dIN0NhbkhzeDNKNUxCS01La1hFVkM4Nk92NVFwUjluRmd1RWtFaWlrMnNNbzlDRDRUX3c0UTJtdw?oc=5",
-   "press": "서울경제",
+   "title": "국악방송·전통공연예술진흥재단 통합 추진",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucWtwbFUtQWpBNXpOdS11aUZQVl96bkhMNDlrek83bkNJYUJLMTVHem1idm5vT0x2TVh4bjEwYjBhb1FSdnlLY2lrVlltaEppRkFfc0FVcnFFU3VZNW1Hd0JaazlRMm85V2ZF?oc=5",
+   "press": "BBS불교방송",
+   "published": "2026-10-27T16:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "정책·지원"
+  },
+  {
+   "title": "문체부·예경, 지역 공연 유통 참여단체·시설 공모…내년 395억원 지원",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMOUtRWU02MjVsalQxVEZZdFN0QjlEcUZGNnhVWXJqX241VFh5SGEzQm1XWHV2QnAxaVNFSG9STGpuRGpKTVk3X0NzQk1XYVlHLXkxSHpJaW5Jenl6d3Bodw?oc=5",
+   "press": "아시아경제",
    "published": "2026-10-27T16:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -1181,18 +1190,9 @@
    "category": "정책·지원"
   },
   {
-   "title": "국악방송·전통공연예술진흥재단 통합 추진",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucWtwbFUtQWpBNXpOdS11aUZQVl96bkhMNDlrek83bkNJYUJLMTVHem1idm5vT0x2TVh4bjEwYjBhb1FSdnlLY2lrVlltaEppRkFfc0FVcnFFU3VZNW1Hd0JaazlRMm85V2ZF?oc=5",
-   "press": "BBS불교방송",
-   "published": "2026-10-27T16:00:00+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "정책·지원"
-  },
-  {
-   "title": "문체부·예경, 지역 공연 유통 참여단체·시설 공모…내년 395억원 지원",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMOUtRWU02MjVsalQxVEZZdFN0QjlEcUZGNnhVWXJqX241VFh5SGEzQm1XWHV2QnAxaVNFSG9STGpuRGpKTVk3X0NzQk1XYVlHLXkxSHpJaW5Jenl6d3Bodw?oc=5",
-   "press": "아시아경제",
+   "title": "국악방송·전통공연예술진흥재단 통합 확정",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqaVFxZmtldlBnWHNkalN4YVVWR2ZSQUl0a21SYVFtWFoxejRQR0pUUjZ4dWZ2WmVjcFpLMUNmZVlSX3RaN1hHUHozbEw0UnVKNXfSAVNBVV95cUxORUJCTjZJTzdXQ3gtTTV3RWpiR3dIN0NhbkhzeDNKNUxCS01La1hFVkM4Nk92NVFwUjluRmd1RWtFaWlrMnNNbzlDRDRUX3c0UTJtdw?oc=5",
+   "press": "서울경제",
    "published": "2026-10-27T16:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -1289,6 +1289,24 @@
    "category": "포럼·행사"
   },
   {
+   "title": "뮤지컬 〈미아 파밀리아〉 여섯 번째 시즌, 오는 2월 개막…“현석준, 조민호 새롭게 합류”",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yRG50ZTFSNVdOWllBS2l4aklSREJkQ0EydmVtTWJaVWZEeU1yUVg1anZ1MVNGcW00UVNlXzlPVjFLTDVPdTNaekp0TUlaM1NXdDI5aGh6VW9YZXhYdzVBZEVuNTRlUmJwZERz?oc=5",
+   "press": "서울문화투데이",
+   "published": "2026-12-07T09:11:39+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "작품 소식"
+  },
+  {
+   "title": "청주시육아종합지원센터, 어린이 뮤지컬 ‘루돌프의 크리스마스’ 공연 진행",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YQzkydVVqa19RSXo3V2dXVXlyLVAtTGlSaUY2MTl6a05Zak5TYXc2Nlh6UzZ1TjdNdThvTEltMzZkMTVmcUVreDFYVk5Gd3I2dmtGT05JTVZJckpTeXJVSjQyZXFMS3ZjNmdiRdIBcEFVX3lxTE9CU2RQUjMtY3o0N2p0Q1g2eEF2aXJncnU1OTF6VGZFQjRzbGFCcmxkdk9ZZGtjRXVaT1pfNjR6SHpHdUMtVG1XQlkwWXU1NWZoaTBvNGhPSUdWZmJyM0VNMmhUS3RkRTlqdmRTWVVjeVk?oc=5",
+   "press": "내외뉴스통신",
+   "published": "2026-12-07T05:49:24+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "작품 소식"
+  },
+  {
    "title": "존 레전드·린 노태지, 고전 뮤지컬 '모방의 삶'으로 뉴욕 무대에서 인종·계급 토론을 열다",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XNWxmQU54aHZtR1Z3Vi1fMnhtUWhoSjFPc1lsLTJnclJlYUk4QlVRdzJiYUI4bmlHbG5kVXVnaW4zaHYzenNEYUtB?oc=5",
    "press": "뉴스N연합",
@@ -1320,6 +1338,15 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uUFl1eTQxUTR5T1V4SFZLbWJ5dXp1LXRtYzZWMlJnZERoZ3RwakRYVGJfV3FuWWY4bE1XamxIN0FQb2VUelVweXdDUjNQOGVsQTNlQTJNdXN3aHJ5Y3UwNy1zczdSY0RONXVrTU5tUlhkU3NrTnh1edIBeEFVX3lxTE9uUFl1eTQxUTR5T1V4SFZLbWJ5dXp1LXRtYzZWMlJnZERoZ3RwakRYVGJfV3FuWWY4bE1XamxIN0FQb2VUelVweXdDUjNQOGVsQTNlQTJNdXN3aHJ5Y3UwNy1zczdSY0RONXVrTU5tUlhkU3NrTnh1eQ?oc=5",
    "press": "뉴시스",
    "published": "2026-12-06T15:24:41+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "작품 소식"
+  },
+  {
+   "title": "뮤지컬 열정 발굴하는 경기문화재단, 6개 대학 ‘작품’ 무대로 확대",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM2lqX2lGYm9MbnUwT3A1QUMyRkRjazRaMHEwbHR0TUNrU0Z2R1dGenhiLWZ5QmRfT2pmdUcyUWlOTk1CRW5KX3Q3SEZXMk1HcjFCQWN6MUx1UjQ1THlTcm1kaTlwdnpacDNXMEFVbWdlUG80dlF5NjVDWXM5dnN5S0NLOUdOckRB?oc=5",
+   "press": "경기신문",
+   "published": "2026-12-06T14:25:04+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "작품 소식"
@@ -1383,15 +1410,6 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0aVpOM0JDY0s1TF8yaHFxVGJCWkV0VEZ1VlIxSTBEbGd3VUdTUFpNUXpfN3c0RC1uTEFrcHBxYVhYQXh0alA0VWwtLWFmNElMdm96YVVCbGVmWE3SAWBBVV95cUxQOE5ucTNHUEpaSnR1dlpDSmszX21IRHFxbUVxZ051VGxkd0ZieVJ0cjA3bkQyTGI5b2syOHBTS2p4WDVBNWdwQVAxaGwtdlhlOTRYWjBWYXFvbUxxNk9wVVY?oc=5",
    "press": "연합뉴스",
    "published": "2026-12-06T07:30:00+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "작품 소식"
-  },
-  {
-   "title": "[게임 이모저모] 카카오게임즈, 청각장애인 위한 뮤지컬 자막 제작 봉사활동 外",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zeHRnb0FPTFluT2FtT3JBWXNTSHJ4X1IwUmhMN3FUX0t4WGxhcW5Ya3h1b3ljdU1KVEhxSlZFMHhkVUhGME5xNjZHSTBISFpfd3JUN1ZxMm0zS1FSYnlJbzJNN2ZPRXdqYUJOdQ?oc=5",
-   "press": "워크투데이",
-   "published": "2026-12-06T00:42:15+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "작품 소식"
@@ -1487,6 +1505,33 @@
    "category": "작품 소식"
   },
   {
+   "title": "\"음악 잃은 천재, 다시 건반 앞에\"...뮤지컬 '라흐마니노프' 영도 온다",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42b3ktbzdvLTUwYjl3X0dnMVNBSFg5b2d4YWRtTkdneTZPTHdUWWU1VkZDQ3V0Q19GMWltcV9jbkxXZUpEUnh0RGhjR29pbFJKZkZQOGNON3VxTTFBSmo0YlF5RmhkNm83dFNZOUVBdw?oc=5",
+   "press": "https://www.trend-korea.co.kr/",
+   "published": "2026-12-04T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "작품 소식"
+  },
+  {
+   "title": "DIMF 창작 뮤지컬, 해외 진출 잇따라",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWnNGS3M1SFFlc2ctQWU3RmZrRnlmTGh1WGtTUTNsb01nWmlQYUIwUXJ6dW16SVVjTWlKWGdvdEZrT2dOLTZBV3I2SzBmX1Q5dzFqSmE5Q0pUQnVhN2JLQVV3VlJVWHZNSEdvVW45ZnJLdTdHZWJIenM0SjZKRGE3S25wTkNXZw?oc=5",
+   "press": "Tbc.co.kr",
+   "published": "2026-12-04T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "작품 소식"
+  },
+  {
+   "title": "가을밤 서울숲, 뮤지컬에 취하다...‘서울스테이지 in 어텀’ 오는 18일 개막",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MU0xuOHRWb3lSN0hEbVA3UkRvS3V2TmtEbVZfYXRTNTlYbFRUNXJ4dHllS1RaaWpmeWxudWlNdXFGNmJMV0V5WFd1VFNTX1ZuaUY4UjladzFqVDdSLU5EeWdxRENMN3VseEZZMHVvTQ?oc=5",
+   "press": "https://www.trend-korea.co.kr/",
+   "published": "2026-12-04T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "작품 소식"
+  },
+  {
    "title": "[이슈] ‘브로드웨이 거장’ 속속 한국행…‘K뮤지컬’ 내한의 새 무대로",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWFhtSDc3b0VlT0t6MWtjWEg0SjZOYjl5MG9VQ2RLOU1SV1RrSklIVXJvbFZUS0JWU1FwVnBaMTRpZHRKcTB1M0FpNENSd2lyZHBNRQ?oc=5",
    "press": "JTBC",
@@ -1559,6 +1604,15 @@
    "category": "작품 소식"
   },
   {
+   "title": "1930년대 경성, 그리고 뱀파이어...'현혹' 창작 뮤지컬로 '재탄생'",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzN2xFZm5YeWV2aXd1WXBrZjU1a3IxbS0xSVl3UWloc2hTdWVjbTZuaVJnQ2YyYkhrTnZKeC1ndHp2akoyS25IWE1SOXdpbEZQX3ViUFJLVzVBd1VIQ0hEWHAwb1RVUQ?oc=5",
+   "press": "뉴스컬처",
+   "published": "2026-12-04T12:06:23+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "작품 소식"
+  },
+  {
    "title": "밀양시, 뮤지컬로 만나는 인문학 특강 운영",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FdW5rSTM3UU1DVVk1Z3QzQ2FEbXlHcTdkZWdwMkFlcEJjWXo4WlZMSldmX2o0bDhiVTJTRHdxVGp6WW9aQlpDY0VpOUtJSVNGczgyY2djOVc5RW9sUWlVTGR5dw?oc=5",
    "press": "경남도민뉴스",
@@ -1590,60 +1644,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YN1NvSUVLNWhNV0Z2TjZaaXhKNkNDdC1MMldXNnpzRHVYYm5kRkliTU9DUTFjUF83bUU0OGR3akIzRndMbE9Ha2VRQm5UT242NHFfSVB4aXJsNXZG?oc=5",
    "press": "뉴스핌",
    "published": "2026-12-04T05:09:00+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "작품 소식"
-  },
-  {
-   "title": "“옥주현 비난 성명 배우들 남경주엔 가만 있나”…뮤지컬계에 ‘남경주 인맥’ 불똥 튀었다",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xUjBHOVpROU9rVHhkbVlTejBjdThZWEk2dDluR0ExV2JDdEJNYjhlUGVhM0dhTzd1bWV5Q1RWdW1UbnJrRFVSMTJHb3pLTnFJYnZiOWNvcGtUOVBzQ0tRTQ?oc=5",
-   "press": "헤럴드경제 미주판",
-   "published": "2026-12-04T00:10:00+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "작품 소식"
-  },
-  {
-   "title": "예산군, 추억과 설렘 가득한 뮤지컬 ‘써니텐’ 12월 19일 문예회관서 공연",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1US01WZzhwcGJSaml6eFRzWkFGQ01PNzFRcGZjUFBxZ3YyVTZGdjB4azk5aDg4N3FNSkc0VUJ5R2lXUzJOd1dpZXQwM0hULWtQTGR4SGI0OEVyNnhwbFA0aHl5ZWFheU9X0gFsQVVfeXFMT3JhVVpYTW9SV0hZb3ItM2prUTFaTl9MdDFvUVdzVmMwZ2hNNC15N1JKVUlVLXFNaElFRmxweU56a3Nkc0EtcXZBY05ydkR6M01vamxjT0Q4Qi00SHVfS01wUUJLNTVPSmhWbmpV?oc=5",
-   "press": "글로컬타임스",
-   "published": "2026-12-03T18:40:40+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "작품 소식"
-  },
-  {
-   "title": "아이들엔 환상동화, 어른들엔 힐링극…뮤지컬 '크리스마스 캐럴'",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43YjBKSkVJQzVkNTRuWTRuazdkRTYydHNOOG5HanJ3TWtHNUFPMGhHVk5Da3cyUmdoeWNLVmdndVB2Q3dtUlVMVkhHNGNQTEJ6dkp5ei1MVFZGNG9NTlVTRtIBYEFVX3lxTE43YjBKSkVJQzVkNTRuWTRuazdkRTYydHNOOG5HanJ3TWtHNUFPMGhHVk5Da3cyUmdoeWNLVmdndVB2Q3dtUlVMVkhHNGNQTEJ6dkp5ei1MVFZGNG9NTlVTRg?oc=5",
-   "press": "연합뉴스",
-   "published": "2026-12-03T18:30:07+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "작품 소식"
-  },
-  {
-   "title": "케이 뮤지컬을 하며 아이돌과 다른 본인을 찾았다고?! 효린 케이 완디는 에겐?테토? [웬디의 영스트리트]",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Sd3BYNzNYc1hZajRZMFVpVTZGaDlNRThacGM3OWRuNFhDemI5bFBTVGZGZDQzdWlSd0tBSzNrNDl3TllybTVzVkhOaExzckZwVGdObW9nMEozNGgzQXhST2FlZnN6amowSEN3b1BueWI?oc=5",
-   "press": "programs.sbs.co.kr",
-   "published": "2026-12-03T16:53:09+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "작품 소식"
-  },
-  {
-   "title": "두 창작뮤지컬의 무대 뒤 30년…‘K뮤지컬 중심에 서다’",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02bDdWcDV6QjBELXF1RE9hRTVFNDBSYUc2bWdtY2dFb3hNbWZfMTdiUmtEWjZvM1VmLWZOSFBvWklBMXd2cENtcl84U1BLRmxCYXVaclFaNFlZZndvMUFMTGxlWVpVQkhFOURDTTVIRQ?oc=5",
-   "press": "경북일보",
-   "published": "2026-12-03T16:36:54+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "작품 소식"
-  },
-  {
-   "title": "창작 뮤지컬 '황홀한 그림자' 2027년 1월 개막... 출연진 공개",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxX1RiOWljMkRDMUdxSmo3N29yNTBGRTMwaU5SYk5PWkJLNjlNRU15VVJrd184SjdWSjBzQ0N2X25Ld1cxS1ZOcGlUUTNHQ3BGamJwR2ptcV9fb3M?oc=5",
-   "press": "선데이뉴스신문",
-   "published": "2026-12-03T16:03:19+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "작품 소식"
