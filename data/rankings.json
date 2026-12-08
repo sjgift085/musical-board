@@ -1,27 +1,38 @@
 {
- "updatedAt": "2026-12-08T13:28:17+09:00",
+ "updatedAt": "2026-12-09T03:41:39+09:00",
  "sources": {
   "interpark": {
    "name": "인터파크(NOL) 티켓",
    "url": "https://tickets.interpark.com/contents/ranking?genre=MUSICAL",
-   "updatedAt": "2026-12-08T13:28:17+09:00",
+   "updatedAt": "2026-12-09T03:41:39+09:00",
    "items": [
     {
      "rank": 1,
      "title": "뮤지컬 〈두 도시 이야기〉",
      "venue": "광림아트센터 BBCH홀",
-     "rate": "39.4%",
+     "rate": "30.1%",
      "start": "2026-11-11",
      "end": "2027-02-08",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013098_p.gif",
      "url": "https://nol.yanolja.com/ticket/products/26013098",
-     "change": "new"
+     "change": 0
     },
     {
      "rank": 2,
+     "title": "프랑스 뮤지컬 〈로미오와 줄리엣〉",
+     "venue": "한전아트센터",
+     "rate": "9.7%",
+     "start": "2026-12-01",
+     "end": "2027-01-31",
+     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015424_p.gif",
+     "url": "https://nol.yanolja.com/ticket/products/26015424",
+     "change": "new"
+    },
+    {
+     "rank": 3,
      "title": "뮤지컬 스위니토드(SWEENEY TODD) - 10주년",
      "venue": "디큐브 링크아트센터",
-     "rate": "9.0%",
+     "rate": "6.8%",
      "start": "2026-12-04",
      "end": "2027-05-02",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014509_p.gif",
@@ -29,10 +40,10 @@
      "change": -1
     },
     {
-     "rank": 3,
+     "rank": 4,
      "title": "뮤지컬 〈레베카〉",
      "venue": "충무아트센터 대극장",
-     "rate": "8.1%",
+     "rate": "6.6%",
      "start": "2026-11-24",
      "end": "2027-03-14",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013993_p.gif",
@@ -40,10 +51,10 @@
      "change": -1
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "뮤지컬 〈오페라의 유령〉 40주년 스페셜 시즌 (Phantom of The Opera)",
      "venue": "블루스퀘어 우리은행홀",
-     "rate": "5.4%",
+     "rate": "5.0%",
      "start": "2026-12-18",
      "end": "2027-02-28",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013995_p.gif",
@@ -51,70 +62,59 @@
      "change": -1
     },
     {
-     "rank": 5,
+     "rank": 6,
+     "title": "뮤지컬 〈앨런 튜링〉",
+     "venue": "예스24아트원 1관",
+     "rate": "4.9%",
+     "start": "2026-12-16",
+     "end": "2027-03-14",
+     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014988_p.gif",
+     "url": "https://nol.yanolja.com/ticket/products/26014988",
+     "change": "new"
+    },
+    {
+     "rank": 7,
      "title": "뮤지컬 〈미세스 다웃파이어〉",
      "venue": "GS아트센터",
-     "rate": "4.2%",
+     "rate": "4.1%",
      "start": "2026-12-03",
      "end": "2027-02-21",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014015_p.gif",
      "url": "https://nol.yanolja.com/ticket/products/26014015",
-     "change": 0
+     "change": -2
     },
     {
-     "rank": 6,
-     "title": "뮤지컬 〈시카고〉",
-     "venue": "LG아트센터 서울 LG SIGNATURE 홀",
-     "rate": "3.6%",
-     "start": "2026-12-05",
-     "end": "2027-03-14",
-     "poster": "https://ticketimage.interpark.com/Play/image/large/L0/L0000150_p.gif",
-     "url": "https://nol.yanolja.com/ticket/products/L0000150",
-     "change": 0
-    },
-    {
-     "rank": 7,
+     "rank": 8,
      "title": "뮤지컬 〈여신님이 보고 계셔〉",
      "venue": "NOL 유니플렉스 1관",
-     "rate": "3.6%",
+     "rate": "3.2%",
      "start": "2026-11-24",
      "end": "2027-03-01",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014511_p.gif",
      "url": "https://nol.yanolja.com/ticket/products/26014511",
-     "change": -3
-    },
-    {
-     "rank": 8,
-     "title": "국립극장 마당놀이 〈춘풍처도 온다〉",
-     "venue": "국립극장 하늘극장",
-     "rate": "2.2%",
-     "start": "2026-11-27",
-     "end": "2027-01-24",
-     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26009842_p.gif",
-     "url": "https://nol.yanolja.com/ticket/products/26009842",
-     "change": "new"
+     "change": -1
     },
     {
      "rank": 9,
-     "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical)",
-     "venue": "샤롯데씨어터",
-     "rate": "2.2%",
-     "start": "2026-08-13",
-     "end": "2027-03-01",
-     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26007416_p.gif",
-     "url": "https://nol.yanolja.com/ticket/products/26007416",
-     "change": 0
+     "title": "뮤지컬 〈시카고〉",
+     "venue": "LG아트센터 서울 LG SIGNATURE 홀",
+     "rate": "2.9%",
+     "start": "2026-12-05",
+     "end": "2027-03-14",
+     "poster": "https://ticketimage.interpark.com/Play/image/large/L0/L0000150_p.gif",
+     "url": "https://nol.yanolja.com/ticket/products/L0000150",
+     "change": -3
     },
     {
      "rank": 10,
-     "title": "뮤지컬 〈빨래〉 - 32차 프로덕션",
-     "venue": "NOL 유니플렉스 2관",
-     "rate": "2.2%",
-     "start": "2026-06-11",
-     "end": "2027-02-21",
-     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26007159_p.gif",
-     "url": "https://nol.yanolja.com/ticket/products/26007159",
-     "change": -3
+     "title": "뮤지컬 〈사춘기〉",
+     "venue": "예그린씨어터",
+     "rate": "2.5%",
+     "start": "2026-11-09",
+     "end": "2027-01-31",
+     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013198_p.gif",
+     "url": "https://nol.yanolja.com/ticket/products/26013198",
+     "change": "new"
     }
    ]
   },
