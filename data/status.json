@@ -3,23 +3,23 @@
   "artnuri": {
    "name": "아트누리",
    "home": "https://artnuri.or.kr",
-   "checkedAt": "2026-12-09T03:40:52+09:00",
+   "checkedAt": "2026-12-09T14:52:31+09:00",
    "ok": true,
    "count": 30,
-   "added": 2
+   "added": 0
   },
   "culture": {
    "name": "문화포털",
    "home": "https://www.culture.go.kr",
-   "checkedAt": "2026-12-09T03:40:52+09:00",
+   "checkedAt": "2026-12-09T14:52:31+09:00",
    "ok": true,
-   "count": 46,
-   "added": 2
+   "count": 47,
+   "added": 1
   },
   "arko": {
    "name": "아르코 통합플랫폼",
    "home": "https://thearts.arko.or.kr",
-   "checkedAt": "2026-12-09T03:40:52+09:00",
+   "checkedAt": "2026-12-09T14:52:31+09:00",
    "ok": true,
    "count": 30,
    "added": 0
@@ -27,15 +27,15 @@
   "storyum": {
    "name": "스토리움",
    "home": "https://www.storyum.kr",
-   "checkedAt": "2026-12-09T03:40:52+09:00",
+   "checkedAt": "2026-12-09T14:52:31+09:00",
    "ok": true,
    "count": 21,
-   "added": 0
+   "added": 4
   },
   "cbfc": {
    "name": "충북문화재단",
    "home": "https://www.cbfc.or.kr",
-   "checkedAt": "2026-12-09T03:40:52+09:00",
+   "checkedAt": "2026-12-09T14:52:31+09:00",
    "group": "region",
    "groupName": "지역",
    "ok": true,
@@ -45,35 +45,33 @@
   }
  },
  "news": {
-  "checkedAt": "2026-12-09T03:41:39+09:00",
-  "count": 188,
+  "checkedAt": "2026-12-09T14:53:17+09:00",
+  "count": 194,
   "errors": [],
   "ok": true
  },
- "updatedAt": "2026-12-09T03:42:40+09:00",
+ "updatedAt": "2026-12-09T14:53:19+09:00",
  "rankings": {
   "interpark": {
    "name": "인터파크(NOL) 티켓",
    "home": "https://tickets.interpark.com/contents/ranking?genre=MUSICAL",
-   "checkedAt": "2026-12-09T03:41:39+09:00",
+   "checkedAt": "2026-12-09T14:53:17+09:00",
    "ok": true,
    "count": 10
   },
   "yes24": {
    "name": "예스24 티켓",
    "home": "http://ticket.yes24.com/Rank/Musical",
-   "checkedAt": "2026-12-09T03:41:39+09:00",
-   "error": "ConnectTimeout: HTTPConnectionPool(host='ticket.yes24.com', port=80): Max retries exceeded with url: /New/Rank/Ajax/RankList.aspx (Caused by ConnectTimeoutError(<HTTPConnection(host='ticket.yes24.com', port=80) at 0x75b9003963f0>, 'Connection to ticket.yes24.com timed out. (connect timeout=30)'))",
-   "ok": false,
-   "count": 0
+   "checkedAt": "2026-12-09T14:53:17+09:00",
+   "ok": true,
+   "count": 20
   },
   "melon": {
    "name": "멜론티켓",
    "home": "https://ticket.melon.com/ranking/index.htm",
-   "checkedAt": "2026-12-09T03:41:39+09:00",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='tktapi.melon.com', port=443): Max retries exceeded with url: /poc/ranking/listFromHourly.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='tktapi.melon.com', port=443) at 0x75b900396e10>, 'Connection to tktapi.melon.com timed out. (connect timeout=3",
-   "ok": false,
-   "count": 0
+   "checkedAt": "2026-12-09T14:53:17+09:00",
+   "ok": true,
+   "count": 4
   }
  }
 }
