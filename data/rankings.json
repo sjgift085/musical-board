@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-20T21:32:17+09:00",
+ "updatedAt": "2026-12-21T04:23:18+09:00",
  "sources": {
   "interpark": {
    "name": "인터파크(NOL) 티켓",
    "url": "https://tickets.interpark.com/contents/ranking?genre=MUSICAL",
-   "updatedAt": "2026-12-20T21:32:17+09:00",
+   "updatedAt": "2026-12-21T04:23:18+09:00",
    "items": [
     {
      "rank": 1,
      "title": "뮤지컬 〈레베카〉",
      "venue": "충무아트센터 대극장",
-     "rate": "9.1%",
+     "rate": "9.6%",
      "start": "2026-11-24",
      "end": "2027-03-14",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013993_p.gif",
@@ -21,7 +21,7 @@
      "rank": 2,
      "title": "뮤지컬 〈오페라의 유령〉 40주년 스페셜 시즌 (Phantom of The Opera)",
      "venue": "블루스퀘어 우리은행홀",
-     "rate": "8.0%",
+     "rate": "7.9%",
      "start": "2026-12-18",
      "end": "2027-02-28",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013995_p.gif",
@@ -37,13 +37,13 @@
      "end": "2027-03-14",
      "poster": "https://ticketimage.interpark.com/Play/image/large/L0/L0000150_p.gif",
      "url": "https://nol.yanolja.com/ticket/products/L0000150",
-     "change": 3
+     "change": 0
     },
     {
      "rank": 4,
      "title": "뮤지컬 〈미세스 다웃파이어〉",
      "venue": "GS아트센터",
-     "rate": "5.8%",
+     "rate": "5.9%",
      "start": "2026-12-03",
      "end": "2027-02-21",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014015_p.gif",
@@ -54,37 +54,59 @@
      "rank": 5,
      "title": "뮤지컬 〈여신님이 보고 계셔〉",
      "venue": "NOL 유니플렉스 1관",
-     "rate": "5.4%",
+     "rate": "5.1%",
      "start": "2026-11-24",
      "end": "2027-03-01",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014511_p.gif",
      "url": "https://nol.yanolja.com/ticket/products/26014511",
-     "change": -2
+     "change": 0
     },
     {
      "rank": 6,
      "title": "뮤지컬 〈모차르트!〉",
      "venue": "예술의전당 오페라극장",
-     "rate": "4.9%",
+     "rate": "5.0%",
      "start": "2027-01-16",
      "end": "2027-03-14",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017078_p.gif",
      "url": "https://nol.yanolja.com/ticket/products/26017078",
-     "change": 1
+     "change": 0
     },
     {
      "rank": 7,
      "title": "뮤지컬 스위니토드(SWEENEY TODD) - 10주년",
      "venue": "디큐브 링크아트센터",
-     "rate": "4.7%",
+     "rate": "4.8%",
      "start": "2026-12-04",
      "end": "2027-05-02",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014509_p.gif",
      "url": "https://nol.yanolja.com/ticket/products/26014509",
-     "change": 2
+     "change": 0
     },
     {
      "rank": 8,
+     "title": "뮤지컬 〈해밀턴〉 내한공연 - 부산 (Musical HAMILTON)",
+     "venue": "부산 드림씨어터",
+     "rate": "4.3%",
+     "start": "2026-12-15",
+     "end": "2027-01-16",
+     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015651_p.gif",
+     "url": "https://nol.yanolja.com/ticket/products/26015651",
+     "change": 1
+    },
+    {
+     "rank": 9,
+     "title": "뮤지컬 〈캣츠〉 내한공연 - 대구 (Musical CATS)",
+     "venue": "계명아트센터",
+     "rate": "4.0%",
+     "start": "2026-12-18",
+     "end": "2027-01-03",
+     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013215_p.gif",
+     "url": "https://nol.yanolja.com/ticket/products/26013215",
+     "change": 1
+    },
+    {
+     "rank": 10,
      "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical)",
      "venue": "샤롯데씨어터",
      "rate": "4.0%",
@@ -92,36 +114,14 @@
      "end": "2027-03-01",
      "poster": "https://ticketimage.interpark.com/Play/image/large/26/26007416_p.gif",
      "url": "https://nol.yanolja.com/ticket/products/26007416",
-     "change": -3
-    },
-    {
-     "rank": 9,
-     "title": "뮤지컬 〈해밀턴〉 내한공연 - 부산 (Musical HAMILTON)",
-     "venue": "부산 드림씨어터",
-     "rate": "4.0%",
-     "start": "2026-12-15",
-     "end": "2027-01-16",
-     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015651_p.gif",
-     "url": "https://nol.yanolja.com/ticket/products/26015651",
-     "change": -1
-    },
-    {
-     "rank": 10,
-     "title": "뮤지컬 〈캣츠〉 내한공연 - 대구 (Musical CATS)",
-     "venue": "계명아트센터",
-     "rate": "3.9%",
-     "start": "2026-12-18",
-     "end": "2027-01-03",
-     "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013215_p.gif",
-     "url": "https://nol.yanolja.com/ticket/products/26013215",
-     "change": 0
+     "change": -2
     }
    ]
   },
   "yes24": {
    "name": "예스24 티켓",
    "url": "http://ticket.yes24.com/Rank/Musical",
-   "updatedAt": "2026-12-20T21:32:17+09:00",
+   "updatedAt": "2026-12-21T04:23:18+09:00",
    "items": [
     {
      "rank": 1,
@@ -129,7 +129,7 @@
      "start": "2027-01-22",
      "end": "2027-01-24",
      "venue": "평택아트센터 대공연장",
-     "rate": "13.1%",
+     "rate": "12.6%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202612/20261208/20261208-61502.jpg",
      "change": 0,
      "url": "http://ticket.yes24.com/Perf/61502"
@@ -140,7 +140,7 @@
      "start": "2026-12-11",
      "end": "2027-03-07",
      "venue": "예스24스테이지 3관",
-     "rate": "12.1%",
+     "rate": "11.1%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202610/20261022/20261022-60772.jpg",
      "change": 0,
      "url": "http://ticket.yes24.com/Perf/60772"
@@ -151,7 +151,7 @@
      "start": "2026-08-13",
      "end": "2027-03-01",
      "venue": "샤롯데씨어터",
-     "rate": "9%",
+     "rate": "8.9%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202612/20261208/20261208-58563.jpg",
      "change": 2,
      "url": "http://ticket.yes24.com/Perf/58563"
@@ -162,7 +162,7 @@
      "start": "2026-11-11",
      "end": "2027-02-08",
      "venue": "광림아트센터 BBCH홀",
-     "rate": "7.1%",
+     "rate": "7.3%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202609/20260916/20260916-60128.jpg",
      "change": 9,
      "url": "http://ticket.yes24.com/Perf/60128"
@@ -184,76 +184,76 @@
      "start": "2026-12-08",
      "end": "2027-02-28",
      "venue": "대학로 TOM 1관",
-     "rate": "5.7%",
+     "rate": "6.4%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202610/20261028/20261028-60836.jpg",
      "change": 1,
      "url": "http://ticket.yes24.com/Perf/60836"
     },
     {
      "rank": 7,
-     "title": "뮤지컬 [아가사 AGATHA]",
-     "start": "2026-12-09",
-     "end": "2027-02-28",
-     "venue": "NOL 서경스퀘어 스콘1관",
-     "rate": "5.5%",
-     "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261102/20261102-60940.jpg",
-     "change": 2,
-     "url": "http://ticket.yes24.com/Perf/60940"
-    },
-    {
-     "rank": 8,
      "title": "뮤지컬 [해밀턴] 내한공연 - 부산 (Musical HAMILTON)",
      "start": "2026-12-15",
      "end": "2027-01-16",
      "venue": "부산 드림씨어터",
-     "rate": "5.4%",
+     "rate": "5.9%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261106/20261106-61042.jpg",
-     "change": 2,
+     "change": 3,
      "url": "http://ticket.yes24.com/Perf/61042"
     },
     {
+     "rank": 8,
+     "title": "뮤지컬 [아가사 AGATHA]",
+     "start": "2026-12-09",
+     "end": "2027-02-28",
+     "venue": "NOL 서경스퀘어 스콘1관",
+     "rate": "4.9%",
+     "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261102/20261102-60940.jpg",
+     "change": 1,
+     "url": "http://ticket.yes24.com/Perf/60940"
+    },
+    {
      "rank": 9,
-     "title": "용산문화재단 출범기념 뮤지컬 [크리스마스 캐롤]",
-     "start": "2026-12-12",
-     "end": "2026-12-26",
-     "venue": "용산아트홀 대극장 미르",
-     "rate": "4%",
-     "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261112/20261112-61106.jpg",
-     "change": 5,
-     "url": "http://ticket.yes24.com/Perf/61106"
-    },
-    {
-     "rank": 10,
-     "title": "뮤지컬 [해밀턴] 내한공연 - 서울 (Musical HAMILTON)",
-     "start": "2027-01-21",
-     "end": "2027-03-30",
-     "venue": "세종문화회관 대극장",
-     "rate": "3.5%",
-     "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261106/20261106-61037.jpg",
-     "change": -6,
-     "url": "http://ticket.yes24.com/Perf/61037"
-    },
-    {
-     "rank": 11,
      "title": "뮤지컬 [마하고니]",
      "start": "2026-11-03",
      "end": "2027-01-24",
      "venue": "링크아트센터 페이코홀",
-     "rate": "3.1%",
+     "rate": "3.8%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202609/20260921/20260921-60316.jpg",
-     "change": -3,
+     "change": -1,
      "url": "http://ticket.yes24.com/Perf/60316"
     },
     {
-     "rank": 12,
+     "rank": 10,
+     "title": "용산문화재단 출범기념 뮤지컬 [크리스마스 캐롤]",
+     "start": "2026-12-12",
+     "end": "2026-12-26",
+     "venue": "용산아트홀 대극장 미르",
+     "rate": "3.8%",
+     "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261112/20261112-61106.jpg",
+     "change": 4,
+     "url": "http://ticket.yes24.com/Perf/61106"
+    },
+    {
+     "rank": 11,
      "title": "뮤지컬 [앨런튜링]",
      "start": "2026-12-16",
      "end": "2027-03-14",
      "venue": "예스24아트원 1관",
-     "rate": "2.8%",
+     "rate": "3.4%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202610/20261019/20261019-60658.jpg",
-     "change": -1,
+     "change": 0,
      "url": "http://ticket.yes24.com/Perf/60658"
+    },
+    {
+     "rank": 12,
+     "title": "뮤지컬 [해밀턴] 내한공연 - 서울 (Musical HAMILTON)",
+     "start": "2027-01-21",
+     "end": "2027-03-30",
+     "venue": "세종문화회관 대극장",
+     "rate": "3.4%",
+     "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261106/20261106-61037.jpg",
+     "change": -8,
+     "url": "http://ticket.yes24.com/Perf/61037"
     },
     {
      "rank": 13,
@@ -261,7 +261,7 @@
      "start": "2026-12-16",
      "end": "2027-03-07",
      "venue": "대학로 TOM 2관",
-     "rate": "2.5%",
+     "rate": "2.6%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261111/20261111-61103.jpg",
      "change": 6,
      "url": "http://ticket.yes24.com/Perf/61103"
@@ -279,69 +279,69 @@
     },
     {
      "rank": 15,
-     "title": "뮤지컬 [피장파장의 오류]",
-     "start": "2026-12-08",
-     "end": "2027-02-28",
-     "venue": "브릭스씨어터",
-     "rate": "2.3%",
-     "poster": "https://tkfile.yes24.com/upload2/perfblog/202610/20261030/20261030-60863.jpg",
-     "change": 3,
-     "url": "http://ticket.yes24.com/Perf/60863"
-    },
-    {
-     "rank": 16,
      "title": "프랑스 뮤지컬 [로미오와 줄리엣]",
      "start": "2026-12-01",
      "end": "2027-01-31",
      "venue": "한전아트센터",
-     "rate": "1.8%",
+     "rate": "2.2%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202612/20261215/20261215-60933.jpg",
-     "change": 4,
+     "change": 5,
      "url": "http://ticket.yes24.com/Perf/60933"
     },
     {
+     "rank": 16,
+     "title": "뮤지컬 [피장파장의 오류]",
+     "start": "2026-12-08",
+     "end": "2027-02-28",
+     "venue": "브릭스씨어터",
+     "rate": "2.1%",
+     "poster": "https://tkfile.yes24.com/upload2/perfblog/202610/20261030/20261030-60863.jpg",
+     "change": 2,
+     "url": "http://ticket.yes24.com/Perf/60863"
+    },
+    {
      "rank": 17,
-     "title": "뮤지컬 [앨런튜링] 혜공 전관 - 그래이공 DAY",
-     "start": "2027-01-09",
-     "end": "2027-01-10",
-     "venue": "예스24아트원 1관",
-     "rate": "1.7%",
-     "poster": "https://tkfile.yes24.com/upload2/perfblog/202610/20261019/20261019-60658.jpg",
-     "change": 15,
-     "url": "http://ticket.yes24.com/Perf/61641"
-    },
-    {
-     "rank": 18,
-     "title": "뮤지컬 [렛미플라이]",
-     "start": "2026-10-06",
-     "end": "2027-01-03",
-     "venue": "두산아트센터 연강홀",
-     "rate": "1.4%",
-     "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261116/20261116-59852.jpg",
-     "change": 5,
-     "url": "http://ticket.yes24.com/Perf/59852"
-    },
-    {
-     "rank": 19,
      "title": "[대구] 뮤지컬 [두 도시 이야기]",
      "start": "2027-02-27",
      "end": "2027-02-28",
      "venue": "대구 계명아트센터",
-     "rate": "1.3%",
+     "rate": "1.4%",
      "poster": "https://tkfile.yes24.com/upload2/perfblog/202612/20261217/20261217-61609.jpg",
-     "change": -7,
+     "change": -5,
      "url": "http://ticket.yes24.com/Perf/61609"
     },
     {
-     "rank": 20,
-     "title": "뮤지컬 [풍월주]",
-     "start": "2026-12-09",
-     "end": "2027-03-01",
-     "venue": "플러스씨어터",
+     "rank": 18,
+     "title": "뮤지컬 〈모차르트!〉",
+     "start": "2027-01-16",
+     "end": "2027-03-14",
+     "venue": "예술의전당 오페라극장",
      "rate": "1.3%",
-     "poster": "https://tkfile.yes24.com/upload2/perfblog/202611/20261104/20261104-60967.jpg",
-     "change": -4,
-     "url": "http://ticket.yes24.com/Perf/60967"
+     "poster": "https://tkfile.yes24.com/upload2/perfblog/202612/20261207/20261207-61507.jpg",
+     "change": 11,
+     "url": "http://ticket.yes24.com/Perf/61507"
+    },
+    {
+     "rank": 19,
+     "title": "뮤지컬 [앨런튜링] 혜공 전관 - 그래이공 DAY",
+     "start": "2027-01-09",
+     "end": "2027-01-10",
+     "venue": "예스24아트원 1관",
+     "rate": "1.3%",
+     "poster": "https://tkfile.yes24.com/upload2/perfblog/202610/20261019/20261019-60658.jpg",
+     "change": 13,
+     "url": "http://ticket.yes24.com/Perf/61641"
+    },
+    {
+     "rank": 20,
+     "title": "[부산] 뮤지컬 [두 도시 이야기]",
+     "start": "2027-03-13",
+     "end": "2027-03-14",
+     "venue": "부산 소향씨어터 우리은행홀",
+     "rate": "1.3%",
+     "poster": "https://tkfile.yes24.com/upload2/perfblog/202612/20261217/20261217-61612.jpg",
+     "change": -17,
+     "url": "http://ticket.yes24.com/Perf/61612"
     }
    ]
   },
