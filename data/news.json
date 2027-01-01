@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T02:33:26+09:00",
+ "updatedAt": "2027-01-02T08:49:20+09:00",
  "items": [
   {
    "title": "경기문화재단, '2026 경기 대학생 뮤지컬 페스티벌(GUMF)' 성료",
@@ -72,6 +72,15 @@
    "summary": "",
    "via": "Google 뉴스",
    "category": "포럼·행사"
+  },
+  {
+   "title": "문체부, AI 학습용 문화 공공데이터 19종 개방",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TR0pCNzdydUlXVFNHXzJXdWdLZGgtOVlObmtJQjFNam9hSUJHZjBITDY4SmNVaUs2UVVLak9JOTBqU1lqTjV2VklldUZlSVhqU24waDJBUTViVlJ3aW11cHdzYVZLUHFxMjVLVtIBcEFVX3lxTE41MXJUdGFSTWw1RGdZWnVOWHpnRi1KYk1xSFFleXl2eUVLNnc5YW9sdTFBV25OcWU4djE5cmNHY0dKQmJLWk9xVWVBWVB0NEVwajQyUk01UTVQMmdZWS1KODVydTRrQXdJS1NNWTdNcjc?oc=5",
+   "press": "데일리굿뉴스",
+   "published": "2026-12-31T10:06:25+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "정책·지원"
   },
   {
    "title": "서울연극협회, 제1회 STA 서울연극대상 작품·부문별 수상자 발표",
@@ -326,15 +335,6 @@
    "category": "포럼·행사"
   },
   {
-   "title": "제11회 한국뮤지컬어워즈 기자간담회",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FOF9YR2YteE9ocGN0b3kySXFGMVNxWEhtZTdITURkQlZ2MXV1OFk2aG0yWkg0UnZDOThsSVdXcDlfeGRMLXM2NzE5WQ?oc=5",
-   "press": "뉴스1",
-   "published": "2026-12-21T17:00:00+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "포럼·행사"
-  },
-  {
    "title": "“김준수 배우도 아직 상받은 적 없어요” 제11회 한국뮤지컬어워즈 내년 1월 18일 개최",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wQjRhS0VtaUJOaEljeWE2aWdmRHE3Vy1ucUk5emdVQ21mdXE3bTd0X3JWd3dGVmp3VGl1RnJJZmxiOEQtUUdFcTVvQzh4R21KeV9lbU1n?oc=5",
    "press": "중앙일보",
@@ -353,18 +353,18 @@
    "category": "포럼·행사"
   },
   {
-   "title": "24년 만에 꽃피운 몽유도원, 한국뮤지컬어워즈 최다 후보 올라",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XcGpSekYtZ01MWHFvVEFOcm5fMlFNeGNSMFYwX3hjSGVDa2wwOEhKU05KSXVCSFVJS2w1eFoxUXBaSE9zVmpDWGUyT3MxZ1NkWGg1UVdIZEcwSmVJaF8tMlc4bjVKbWw5RlJSWjR4cmtMMUU?oc=5",
-   "press": "스페셜타임스",
+   "title": "제11회 한국뮤지컬어워즈 기자간담회",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FOF9YR2YteE9ocGN0b3kySXFGMVNxWEhtZTdITURkQlZ2MXV1OFk2aG0yWkg0UnZDOThsSVdXcDlfeGRMLXM2NzE5WQ?oc=5",
+   "press": "뉴스1",
    "published": "2026-12-21T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "포럼·행사"
   },
   {
-   "title": "'나는 반딧불', 韓뮤지컬어워즈 '노미네이트'…'유미의 세포들' 대상 후보(종합)",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xb1EwU2w0YjZQT2J3Rkh4UmFoSWJWZ3FYNGhoSXpNUmU1Z2Z0X0dmY01oVXlVLTlxQjhMOWxsalhZV3hJZG1nbXVRZVNMcHR3a3ZFQ1NtTjdWeFFmSGQxMWI2bFBXNWNHMUpXU1lWX1pRUQ?oc=5",
-   "press": "뉴스1",
+   "title": "24년 만에 꽃피운 몽유도원, 한국뮤지컬어워즈 최다 후보 올라",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XcGpSekYtZ01MWHFvVEFOcm5fMlFNeGNSMFYwX3hjSGVDa2wwOEhKU05KSXVCSFVJS2w1eFoxUXBaSE9zVmpDWGUyT3MxZ1NkWGg1UVdIZEcwSmVJaF8tMlc4bjVKbWw5RlJSWjR4cmtMMUU?oc=5",
+   "press": "스페셜타임스",
    "published": "2026-12-21T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -383,6 +383,24 @@
    "title": "한국뮤지컬어워즈 기자간담회",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBpeFdPRjVIR0VDUDBXTWx2SU8tRVZGWlhtUzlucUp4dDJTaDdoeklrQ3hoQlZsMjUzanBINDZFVFNCMUMxeU1rVmMtYw?oc=5",
    "press": "뉴스1",
+   "published": "2026-12-21T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "포럼·행사"
+  },
+  {
+   "title": "'나는 반딧불', 韓뮤지컬어워즈 '노미네이트'…'유미의 세포들' 대상 후보(종합)",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xb1EwU2w0YjZQT2J3Rkh4UmFoSWJWZ3FYNGhoSXpNUmU1Z2Z0X0dmY01oVXlVLTlxQjhMOWxsalhZV3hJZG1nbXVRZVNMcHR3a3ZFQ1NtTjdWeFFmSGQxMWI2bFBXNWNHMUpXU1lWX1pRUQ?oc=5",
+   "press": "뉴스1",
+   "published": "2026-12-21T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "포럼·행사"
+  },
+  {
+   "title": "'몽유도원', 뮤지컬어워즈 13개 후보…'유미의 세포들' 11개",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XbFFMUXJkZHlFRDZZMnFPQXg5VGI5UUpEaEtBamYwY3ZreUo3SjZ6YmttUHYyOGFwcXc0WjhBMGtvUUJpdGtnRmlHd0NyVjhTajlzQmg0YTZNdlljMmQtUdIBeEFVX3lxTE5MUEZ6R3NqZ2s0MnZ2bXhzUWtFUE9EYmE1dW54N3o2MGFOZHlfZU9WWWt4SXBOOXd4azZkTFQxcHY3R09MTEp5ZlRzRi1ScjNCN2dJUkN1blZ1dnRkMU1GXzI2Q000TmpfMTF5NEVFbm1FUUJ3MndFTA?oc=5",
+   "press": "뉴시스",
    "published": "2026-12-21T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -461,19 +479,19 @@
    "category": "협회·단체"
   },
   {
-   "title": "의정부문화관광재단, 한국뮤지컬협회와 '문화예술 협력' 협약",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15NlNkZTNfT2ZOd2E4Q3QwZm56dS1hRTdBTUxtZ1EwOFduNXlzdUx4U2FPbkM4UElzenpWWXdHSHdGUlZWcGhvMXZjRGFJQ2lUajdmbDRHYlFwdlRf?oc=5",
-   "press": "뉴스핌",
-   "published": "2026-12-17T16:35:00+09:00",
+   "title": "'의정부문화관광재단–한국뮤지컬협회' 상호 협력을 위한 업무협약(MOU) 체결",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uOWFVMmtJWGV2V1dEdnVoajZmMEpTRHFMdzFGaFBSRXhpd0ZSbW9Sd3VDVng3RVRXLVRNQlozZ1VXbjNnTXBUemJMb2NSeFZrTjJGdk45Y2xxR0F0c184UGpn?oc=5",
+   "press": "경기핫타임뉴스",
+   "published": "2026-12-17T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "협회·단체"
   },
   {
-   "title": "'의정부문화관광재단–한국뮤지컬협회' 상호 협력을 위한 업무협약(MOU) 체결",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvQmJ2WVpuTzRiaGJ6YTZMRktXVnlYSEtkWXlWMm8yd09CY1JiSkg2MjZPYmtaOUt6cEJEZnoxRzBqMGF5WkpKOC0xUDU5akVrNW5rQlBnUkduSWlsanFEMWJvZUxuNUU?oc=5",
-   "press": "경기핫타임뉴스",
-   "published": "2026-12-17T14:30:48+09:00",
+   "title": "의정부문화관광재단, 한국뮤지컬협회와 '문화예술 협력' 협약",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15NlNkZTNfT2ZOd2E4Q3QwZm56dS1hRTdBTUxtZ1EwOFduNXlzdUx4U2FPbkM4UElzenpWWXdHSHdGUlZWcGhvMXZjRGFJQ2lUajdmbDRHYlFwdlRf?oc=5",
+   "press": "뉴스핌",
+   "published": "2026-12-17T16:35:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "협회·단체"
@@ -497,15 +515,6 @@
    "category": "포럼·행사"
   },
   {
-   "title": "[포커스] “팔길이 원칙이지 뭐지?”… 강유정 신임 문체부 장관이 던진 예술정책 화두",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RQ0xRdlRSbDNnQTF4THBySUJCLXRMN1pBdTFpa2hFYTU2blBuclg0LW1YN1lkYXhvaVFUd0ZRcklCbWZPcUhfMGk0V3UwSHM?oc=5",
-   "press": "코리아아트뉴스",
-   "published": "2026-12-16T11:20:06+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "정책·지원"
-  },
-  {
    "title": "문체부, 청년 728명이 전 세계에 꽃피운 ‘케이-컬처’ 결실 나눈다",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjeEpEbHl3WXhZd3ZfX2phYzVmcXdqMUNUQ2Nad2VuV1REMjB6TEd1M25MS0gxRnJCR2J3b2poZEt4WUJ2NTlTcVFDbFdQMm15Q21RbzQ3MWxkY2hEa2VxQUZINFI1Zw?oc=5",
    "press": "자유방송",
@@ -518,6 +527,15 @@
    "title": "최은주 고양특례시의원, 청년예술인 창작환경 개선 및 문화예술 지원 예산 확대 촉구",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIQTM2bUY2ci1xbXdIcExlQlByTTRJdDktZW94X09oYmFrMlFHdmstRzFwTHBZNUFnNS1fSkRZemk1NWlLX043b1UtMmhBcXdmX2VpR3VQaEZfTnV3cTk3V1VsVjc0ZEV1OHM4WGhxcw?oc=5",
    "press": "월드장애인사랑뉴스",
+   "published": "2026-12-15T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "정책·지원"
+  },
+  {
+   "title": "최은주 고양시의원 “청년예술인 떠나는 고양…문화예술 지원 예산 확대해야”",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVMm9kWE1IR2g4N2tKSEhqNnBYNExjd3gzazFTRmsyMTY4NGV6WFRhQjFoQjNtU0lHLVpEakpNNUdPTGxDVkZsei1QZUJXcGEwUUFoVUJJbWpERUo5?oc=5",
+   "press": "선데이뉴스신문",
    "published": "2026-12-15T17:00:00+09:00",
    "summary": "",
    "via": "Google 뉴스",
@@ -776,15 +794,6 @@
    "category": "정책·지원"
   },
   {
-   "title": "문체부, 국제문화협업 지원 예산 50% 확대…최대 1억원 지원",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoUmYwcjJCM25YTl9IbVJ5MVdQQ1Fha3JiZDI1Q2kyaWZZQ2tlV3FIaWltS2Z4VUlTSWZfREY2eXZiSFpXdWdqQkZtZ1JIUm5kZUNOY2FnbndONVktSFVpMmRoLW5zeDQyZnJtTzBn?oc=5",
-   "press": "뉴스후플러스",
-   "published": "2026-12-07T17:00:00+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "정책·지원"
-  },
-  {
    "title": "예술경영지원센터 ‘2026 대형 뮤지컬 낭독·시범공연 지원사업’ 선정작",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVNGFnTnBtajhSOVgzZGJTa1ZiR1FNcTI2cWhCVXZPSWJBZmhrdnRnM2pza3FibGhxTVVzLW1Bam0xY0ppRS1mNnhfcWtpZ0I0NXl4TDk0QjBJVC1fTEdIY05wNTMtNjhuLXEw?oc=5",
    "press": "뉴스인",
@@ -911,6 +920,15 @@
    "category": "포럼·행사"
   },
   {
+   "title": "함안군, 다시 돌아온 국민 뮤지컬 ‘넌센스 3’ 공연 개최",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wN0NLOW14WmFqaGp6eXEta3c2VVJPUnRvQW9sUmpKRzhDWG0tanFaZUFFSlJWMmRRM0Z0NnM4Y25wa2Z4VG0ycTM0QUs?oc=5",
+   "press": "이코노믹포스트",
+   "published": "2026-12-01T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "포럼·행사"
+  },
+  {
    "title": "공연예술인의 배움과 성장에 힘 보탠 경기대…뮤지컬배우협회와 교육 협력",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45T0VJd1ZHeXBBMjU1MngxZFZhRUNsZ3RaQlNKU0hMbDVkTi1tZlA4S2V0SjN1MGpobEluRUZBRDQ4TkgzcENfTkQtMmpnV2k4QTIyVHlraGhITGhJM0FQMWhoeWpzcHNFcTlXNw?oc=5",
    "press": "서울뉴스통신",
@@ -972,6 +990,15 @@
    "summary": "",
    "via": "Google 뉴스",
    "category": "포럼·행사"
+  },
+  {
+   "title": "한강 소설 ‘눈송이’, 시진핑 ‘석자 얼음’…강유정 문체부 화두 ‘해빙’",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LdGhjaFA3UTVPR3VTWFA0SGY1WFctSmVnbE5aQUxBbmxwVWR4Z1o2b2RTYUNKYUZsMzZ1REtMQVBFdHd5QXc0T0hndHdHTjNHMHZPS280czI2QQ?oc=5",
+   "press": "한국경제",
+   "published": "2026-11-26T17:00:00+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "정책·지원"
   },
   {
    "title": "한국문화예술위원회, ‘올해의 SNS’ 2관왕… 블로그는 2년 연속 대상",
@@ -1370,6 +1397,15 @@
    "category": "작품 소식"
   },
   {
+   "title": "카카오게임즈, 청각장애인 학생 위한 뮤지컬 '레베카' 관람 후원",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ucWxzdGRZYzFLWWtLNEJfeDR1anltS05fbEU4Mmc3cW5pMEV1MVpjZWNIY2xOYUJQYWlRNEcta203M1JBMVI1TWsxYzU?oc=5",
+   "press": "아이뉴스24",
+   "published": "2026-12-31T10:31:24+09:00",
+   "summary": "",
+   "via": "Google 뉴스",
+   "category": "작품 소식"
+  },
+  {
    "title": "카카오게임즈, 청각장애 학생 80명에 뮤지컬 관람 지원",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wc2RsVGtwcjZyZXEwM3FCSm9Jbkw3S1liLXVmUktuek84VFU5UDYyU2ZNcDNneTFUTndpNU9PQm9lX0o1NE1xaWd0OXI4RnZicU1US1R2NHBwS1QzYVVlekJhZzVCTzlPU2RPU1F3?oc=5",
    "press": "뉴스후플러스",
@@ -1536,15 +1572,6 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03bTlsM1EycDRhdjRta1Y3OEZpNVAzV1NmenItSllhbmZhR1pLVF9QaTB2VGg4UFZMZms1a2pyaGlzNW5qRHhaZnJybWJ6Zw?oc=5",
    "press": "전자신문",
    "published": "2026-12-30T17:48:37+09:00",
-   "summary": "",
-   "via": "Google 뉴스",
-   "category": "작품 소식"
-  },
-  {
-   "title": "EMK뮤지컬컴퍼니, 2027년 라인업 공개",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BblBpd1pEd2lPd0dFSXRWU1l5SXptYl9hYXo4NHNSRnpnZnhNVDFnY0NRQjhMWGxFbUVtNk5FT1pTb04xUHE4Y2E3MmpUQW5oSmg5SGVNdmtKSGZBWW4yMi1DYzVfNU5xRkxUUtIBcEFVX3lxTE5rLVJ5cWRhclpoNWg3QzNRQ0RLWjEyNFRaNHoycE5JNUE4cThweWlUbnNITHdwRGhMTlFBVnVuaW12M1p3OFFQV3BIeGJCbDZzZFQ1NUdtbVZDZU9pQXFMcTlEcnl6OEJYM3pjVHhDMU4?oc=5",
-   "press": "한국금융경제신문",
-   "published": "2026-12-30T17:16:36+09:00",
    "summary": "",
    "via": "Google 뉴스",
    "category": "작품 소식"
